@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107, 120105
 ## Title: |cff8788eeHBLyx_Tools|r
 ## Notes: A collections of features including Combat Indicator and Combat Timer, and more features are coming
 ## Author: HBLyx

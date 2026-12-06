@@ -150,7 +150,7 @@ local function UpdateTooltip(parent, mapID)
     end
 
     local portalID = GetPortalID(mapID)
-    local portalName = C_Spell.GetSpellInfo(portalID).name or ""
+    local portalName =  portalID and C_Spell.GetSpellInfo(portalID).name or ""
 
     if not C_SpellBook.IsSpellInSpellBook(portalID) then
         GameTooltip:AddLine(" ")

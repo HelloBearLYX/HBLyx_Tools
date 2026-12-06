@@ -694,10 +694,10 @@ local function GenerateWeeklyReport()
     return lines
 end
 
----Re-render weeklyFrame from GenerateWeeklyReport, only while PVEFrame is shown
+---Re-render weeklyFrame from GenerateWeeklyReport, only while it is visible
 ---@param self ChallengeEnhance self
 local function RefreshWeeklyFrame(self)
-    if not self.weeklyFrame or not PVEFrame or not PVEFrame:IsShown() then return end
+    if not self.weeklyFrame or not self.weeklyFrame:IsVisible() then return end
 
     local lines = GenerateWeeklyReport() or {}
     local lineHeight = WEEKLY_FONT_SIZE + WEEKLY_LINE_SPACING
@@ -720,10 +720,10 @@ local function RefreshWeeklyFrame(self)
     end
 end
 
----Create the weeklyFrame anchored to the top right of PVEFrame, refreshed whenever PVEFrame is shown
+---Create the weeklyFrame anchored to the top right of PVEFrame, refreshed whenever it is shown
 ---@param self ChallengeEnhance self
 local function CreateWeeklyFrame(self)
-    local frame = CreateFrame("Frame", ADDON_NAME .. "_ChallengeEnhanceWeeklyFrame", PVEFrame, "BackdropTemplate")
+    local frame = CreateFrame("Frame", ADDON_NAME .. "_ChallengeEnhanceWeeklyFrame", ChallengesFrame, "BackdropTemplate")
     -- default height: weekly + keystone = PVEFrame height
     frame:SetSize(WEEKLY_WIDTH, math.max(PVEFrame:GetHeight() - KEYSTONE_FRAME_HEIGHT, 1))
     frame:SetPoint("TOPLEFT", PVEFrame, "TOPRIGHT", 5, 0)
@@ -742,7 +742,7 @@ local function CreateWeeklyFrame(self)
     ApplyWeeklyPosition(self)
     self.weeklyLines = {}
 
-    PVEFrame:HookScript("OnShow", function() RefreshWeeklyFrame(self) end)
+    frame:HookScript("OnShow", function() RefreshWeeklyFrame(self) end)
     RefreshWeeklyFrame(self)
 end
 

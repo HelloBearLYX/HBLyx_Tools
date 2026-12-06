@@ -3,72 +3,69 @@ local L = LibStub("AceLocale-3.0"):GetLocale(ADDON_NAME)
 addon.data = {}
 
 addon.data.SEASON_MAP = {
-	-- Midnight 12.0
-	[588] = {
+	[169] = {
 		enabled = true,
-		instanceID = 2993,
-		journalInstanceID = 1322,
-		portalID = 1286812,
-		name = select(1, EJ_GetInstanceInfo(1322)) or "Altar of Fangs",
-		short = L["Altar of Fangs_short"],
+		instanceID = 558,
+		journalInstanceID = 1195,
+		portalID = 159896,
+		name = select(1, EJ_GetInstanceInfo(558)) or "Iron Docks",
+		short = L["Iron Docks_short"],
 	},
-	[587] = {
+	[251] = {
 		enabled = true,
-		instanceID = 2813,
-		journalInstanceID = 1304,
-		portalID = 1286809,
-		name = select(1, EJ_GetInstanceInfo(1304)) or "Murder Row",
-		short = L["Murder Row_short"],
+		instanceID = 1841,
+		journalInstanceID = 1022,
+		portalID = 410074,
+		name = select(1, EJ_GetInstanceInfo(1022)) or "The Underrot",
+		short = L["The Underrot_short"],
 	},
-	[586] = {
+	[380] = {
 		enabled = true,
-		instanceID = 2825,
-		journalInstanceID = 1311,
-		portalID = 1286807,
-		name = select(1, EJ_GetInstanceInfo(1311)) or "Den of Nalorakk",
-		short = L["Den of Nalorakk_short"],
+		instanceID = 2284,
+		journalInstanceID = 1189,
+		portalID = 354469,
+		name = select(1, EJ_GetInstanceInfo(1189)) or "Sanguine Depths",
+		short = L["Sanguine Depths_short"],
 	},
-	[585] = {
+	[403] = {
 		enabled = true,
-		instanceID = 2923,
-		journalInstanceID = 1313,
-		portalID = 1286804,
-		name = select(1, EJ_GetInstanceInfo(1313)) or "Voidscar Arena",
-		short = L["Voidscar Arena_short"],
+		instanceID = 2451,
+		journalInstanceID = 1197,
+		portalID = 393222,
+		name = select(1, EJ_GetInstanceInfo(1197)) or "Uldaman: Legacy of Tyr",
+		short = L["Uldaman: Legacy of Tyr_short"],
 	},
-	[584] = {
+	[558] = {
 		enabled = true,
-		instanceID = 2859,
-		journalInstanceID = 1309,
-		portalID = 1286801,
-		name = select(1, EJ_GetInstanceInfo(1309)) or "The Blinding Vale",
-		short = L["The Blinding Vale_short"],
+		instanceID = 2811,
+		journalInstanceID = 1300,
+		portalID = 1254572,
+		name = select(1, EJ_GetInstanceInfo(1300)) or "Magisters' Terrace",
+		short = L["Magisters' Terrace_short"],
 	},
-	-- DF 10.0
-	[399] = {
+	[560] = {
 		enabled = true,
-		instanceID = 2521,
-		journalInstanceID = 1202,
-		portalID = 393256,
-		name = select(1, EJ_GetInstanceInfo(1202)) or "Ruby Life Pools",
-		short = L["Ruby Life Pools_short"],
+		instanceID = 2874,
+		journalInstanceID = 1315,
+		portalID = 1254559,
+		name = select(1, EJ_GetInstanceInfo(1315)) or "Maisara Caverns",
+		short = L["Maisara Caverns_short"],
 	},
-	-- BFA
-	[250] = {
+	[541] = {
 		enabled = true,
-		instanceID = 1877,
-		journalInstanceID = 1030,
-		portalID = 1286828,
-		name = select(1, EJ_GetInstanceInfo(1030)) or "Temple of Sethraliss",
-		short = L["Temple of Sethraliss_short"],
+		instanceID = 725,
+		journalInstanceID = 67,
+		portalID = 134400,
+		name = select(1, EJ_GetInstanceInfo(67)) or "The Stonecore",
+		short = L["The Stonecore_short"],
 	},
-	[249] = {
+	[593] = {
 		enabled = true,
-		instanceID = 1762,
-		portalID = 1286831,
-		journalInstanceID = 1041,
-		name = select(1, EJ_GetInstanceInfo(1041)) or "King's Rest",
-		short = L["King's Rest_short"],
+		instanceID = 3062,
+		journalInstanceID = 1329,
+		portalID = 134400,
+		name = select(1, EJ_GetInstanceInfo(1329)) or "Thraegar's Stand",
+		short = L["Thraegar's Stand_short"],
 	},
 }
 

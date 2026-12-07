@@ -464,6 +464,7 @@ L["MicroMenuButton"] = {
 	Housing = "家宅面板",
 	Journal = "冒险者手册",
 	LFG = "|cff00ff00左键|r:寻找队伍\n|cff00ff00右键|r:集合石插件",
+	LFGNoMeetingStone = "|cff00ff00左键|r:寻找队伍",
 }
 L["GroupMenuButton"] = {
 	ReadyCheck = "就位检查",

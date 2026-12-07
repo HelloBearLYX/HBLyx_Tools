@@ -282,7 +282,11 @@ local function LFGButtonAction(self, button)
     button:SetAttribute("type1", "macro")
     button:SetAttribute("macrotext1", "/click LFDMicroButton")
     button:SetAttribute("type2", "macro")
-    button:SetAttribute("macrotext2", "/meetingstone")
+    -- use MeetingStone if it is installed and enabled
+    if C_AddOns.IsAddOnLoaded("MeetingStone") then
+        addon:debug("MeetingStone addon available")
+        button:SetAttribute("macrotext2", "/meetingstone")
+    end
     button:RegisterForClicks("AnyDown")
 end
 
@@ -378,7 +382,10 @@ local BUTTONS = {
     {name = "Teleport", texture = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\MicroMenu\\Teleport.PNG", action = TeleportButtonAction},
     {name = "Housing", texture = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\MicroMenu\\Housing.PNG", action = HousingButtonAction, tooltip = L["MicroMenuButton"]["Housing"]},
     {name = "Journal", texture = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\MicroMenu\\Journal.PNG", action = JournalButtonAction, tooltip = L["MicroMenuButton"]["Journal"]},
-    {name = "LFG", texture = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\MicroMenu\\LFG.PNG", action = LFGButtonAction, tooltip = L["MicroMenuButton"]["LFG"]},
+    {name = "LFG", texture = "Interface\\AddOns\\" .. ADDON_NAME .. "\\Media\\MicroMenu\\LFG.PNG", action = LFGButtonAction, tooltip = function()
+        -- right click is only available when MeetingStone is loaded
+        return C_AddOns.IsAddOnLoaded("MeetingStone") and L["MicroMenuButton"]["LFG"] or L["MicroMenuButton"]["LFGNoMeetingStone"]
+    end},
 }
 local GROUP_BUTTONS = {
     {name = "Marker1", texture = string.format(RAID_MARKER_TEXTURE, 1), action = MakeRaidMarkerAction(1), tooltip = L["GroupMenuButton"]["Marker"]},
@@ -542,7 +549,11 @@ function MicroMenu:Initialize()
             btn:SetScript("OnEnter", function(self)
                 GameTooltip:SetOwner(self, "ANCHOR_BOTTOMRIGHT")
                 btn.texture:SetVertexColor(unpack(HIGHTLIGHT_COLOR))
-                GameTooltip:SetText(button.tooltip or button.name, 1, 1, 1)
+                local tooltip = button.tooltip
+                if type(tooltip) == "function" then
+                    tooltip = tooltip()
+                end
+                GameTooltip:SetText(tooltip or button.name, 1, 1, 1)
                 GameTooltip:Show()
             end)
             btn:SetScript("OnLeave", function(self)

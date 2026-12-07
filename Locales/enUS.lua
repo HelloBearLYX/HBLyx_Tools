@@ -465,6 +465,7 @@ L["MicroMenuButton"] = {
 	Housing = "Housing Panel",
 	Journal = "Encounter Journal",
 	LFG = "|cff00ff00Left|r:Looking For Group\n|cff00ff00Right|r:MeetingStone AddOns",
+	LFGNoMeetingStone = "|cff00ff00Left|r:Looking For Group",
 }
 L["GroupMenuButton"] = {
 	ReadyCheck = "Ready Check",

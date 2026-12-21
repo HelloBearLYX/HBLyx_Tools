@@ -36,6 +36,8 @@ local CURRENT_SEASON_GOSSIP = {
 	[139952] = true,
 	[139953] = true,
 	[139954] = true,
+    -- Maisara Caverns
+    [137428] = true,
 }
 
 

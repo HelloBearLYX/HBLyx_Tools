@@ -82,6 +82,7 @@ local TABS = {
     {text = addon.core:GetModuleName("BattleRes"), type = "Button", module = "BattleRes", tooltip = L["BattleResSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.BattleRes(container) end},
     {text = addon.core:GetModuleName("BloodlustHelper"), type = "Button", module = "BloodlustHelper", tooltip = L["BloodlustHelperSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.BloodlustHelper(container) end},
     {text = addon.core:GetModuleName("AuraHelper"), type = "Button", module = "AuraHelper", tooltip = L["AuraHelperSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.AuraHelper(container) end},
+    {text = addon.core:GetModuleName("TargetedSpells"), type = "Button", module = "TargetedSpells", tooltip = L["TargetedSpellsSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.TargetedSpells(container) end},
     {text = L["UtilityModules"], type = "Text"},
     {text = addon.core:GetModuleName("AuctionHelper"), type = "Button", module = "AuctionHelper", tooltip = L["AuctionHelperSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.AuctionHelper(container) end},
     {text = addon.core:GetModuleName("GossipHelper"), type = "Button", module = "GossipHelper", tooltip = L["GossipHelperSettingsDesc"], panelFunction = function(container) return addon.GUI.tabPanels.GossipHelper(container) end},

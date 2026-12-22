@@ -380,6 +380,17 @@ L["SpellIDInput"] = "法术ID"
 L["SelectTalentReminder"] = "选择已存在提醒"
 L["Scale"] = "缩放"
 
+-- MARK: Targeted Spells
+L["TargetedSpellsSettings"] = "被点名提示"
+L["TargetedSpellsSettingsDesc"] = "以围绕锚点居中排列的图标组显示敌人正在对你施放的法术"
+L["TargetedSpellsNameplateNote"] = "施法通过敌方姓名板追踪。请开启敌方姓名板，并开启“显示屏幕外姓名板”（CVar nameplateShowOffscreen）以追踪视野之外的敌人。"
+L["IconGap"] = "图标间距"
+L["Opacity"] = "不透明度"
+L["ShowAsTank"] = "坦克专精时显示"
+L["GrowCentered"] = "居中"
+L["GrowLeft"] = "向左"
+L["GrowRight"] = "向右"
+
 -- MARK: Auction Helper
 L["AuctionHelperSettings"] = "拍卖助手"
 L["AuctionHelperTitle"] = "HBLyx拍卖助手"

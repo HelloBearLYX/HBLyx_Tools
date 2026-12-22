@@ -380,6 +380,17 @@ L["SpellIDInput"] = "Spell ID"
 L["SelectTalentReminder"] = "Select Existing Talent Reminder"
 L["Scale"] = "Scale"
 
+-- MARK: Targeted Spells
+L["TargetedSpellsSettings"] = "Targeted Spells"
+L["TargetedSpellsSettingsDesc"] = "Show the spells enemies are casting at you as a group of icons centered around an anchor"
+L["TargetedSpellsNameplateNote"] = "Casts are tracked through enemy nameplates. Enable enemy nameplates, and \"Show nameplates offscreen\" (CVar nameplateShowOffscreen) to also track enemies outside of your view."
+L["IconGap"] = "Icon Gap"
+L["Opacity"] = "Opacity"
+L["ShowAsTank"] = "Show on Tank Specializations"
+L["GrowCentered"] = "Centered"
+L["GrowLeft"] = "Left"
+L["GrowRight"] = "Right"
+
 -- MARK: Auction Helper
 L["AuctionHelperSettings"] = "Auction Helper"
 L["AuctionHelperTitle"] = "HBLyx Auction Helper"

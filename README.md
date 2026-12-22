@@ -16,6 +16,7 @@
 - **BattleRes**: indicator: display the BattleRes states
 - **Bloodlust Helper**: demonstrate bloodlust aura and register bloodlust activate and ready sound
 - **Aura Helper**: create cutomizable aura containers to track buffs/debuffs on player/co-tank
+- **Targeted Spells**: track the spell targeted at you with the cast countdown with customizable options
 ### **Utility Modules**
 - **Auction Helper**: a consumerables, enhancements, and craft quick search panel for the auction house
 - **Gossip Helper**: automatically select the registered gossip options
@@ -46,6 +47,7 @@
 - **战复计时器**: 显示战复的冷却和充能状态
 - **嗜血助手**: 显示嗜血光环容器, 并在获得嗜血/英勇和疲劳类减益时播放可自定义的声音提醒
 - **自定义光环追踪**: 追踪玩家/副坦克触发的光环，并显示和播放声音警报，支持自定义选项
+- **被点名提示**: 追踪以你为目标的法术并显示施法倒计时，支持自定义选项
 ### **实用模块**
 - **拍卖助手**: 一个用于拍卖行的消耗品、附魔和制作材料快速搜索面板
 - **对话助手**: 自动选择已注册的对话选项

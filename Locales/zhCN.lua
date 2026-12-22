@@ -382,7 +382,7 @@ L["Scale"] = "缩放"
 
 -- MARK: Targeted Spells
 L["TargetedSpellsSettings"] = "被点名提示"
-L["TargetedSpellsSettingsDesc"] = "以围绕锚点居中排列的图标组显示敌人正在对你施放的法术"
+L["TargetedSpellsSettingsDesc"] = "追踪以你为目标的法术并显示施法倒计时，支持自定义选项"
 L["TargetedSpellsNameplateNote"] = "施法通过敌方姓名板追踪。请开启敌方姓名板，并开启“显示屏幕外姓名板”（CVar nameplateShowOffscreen）以追踪视野之外的敌人。"
 L["IconGap"] = "图标间距"
 L["Opacity"] = "不透明度"

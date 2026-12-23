@@ -23,6 +23,8 @@ local MAX_NAMEPLATES = 40
 local TEST_SPELLS = {1259790, 105174, 116858}
 local UNKNOWN_ICON = 134400
 local COOLDOWN_TEXT_SCALE = 0.75 -- same as AuraHelper, the template's countdown text auto-sizes with the frame
+local VISIBLE_COLOR = CreateColor(1, 1, 1, 1)
+local HIDDEN_COLOR = CreateColor(1, 1, 1, 0)
 
 local UNIT_EVENTS = {
     "UNIT_TARGET",
@@ -251,11 +253,12 @@ end
 ---Show the icon only if the cast targets the player, without ever branching on a secret value
 ---@param icon Frame
 local function ApplyTargetVisibility(icon)
-    local isPlayerTarget = PlayerIsSpellTarget(icon.unit, "player")
+    local isPlayerTarget = PlayerIsSpellTarget(icon.unit)
 
     if issecretvalue and issecretvalue(isPlayerTarget) then
         -- the icon keeps its slot, only its alpha follows the secret target
-        icon:SetAlphaFromBoolean(isPlayerTarget, 1, 0)
+        local color = C_CurveUtil.EvaluateColorFromBoolean(isPlayerTarget, VISIBLE_COLOR, HIDDEN_COLOR)
+        icon:SetAlpha(select(4, color:GetRGBA()))
         icon.hidden = nil
     else
         icon:SetAlpha(1)

@@ -23,5 +23,5 @@
   <Script file="GossipHelper.lua"/>
   <Script file="ChannelHelper.lua"/>
   <Script file="AutoMacroHelper.lua"/>
-  <Script file="TargetedSpells.lua"/>
+  <!-- <Script file="TargetedSpells.lua"/> -->
 </Ui>
